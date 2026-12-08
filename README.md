@@ -1,6 +1,6 @@
 # Hi, I'm Lucas 👋
 
-**Software Engineer** · Brazil 🇧🇷
+**Software Engineer** · Applied AI & LLM systems · Brazil 🇧🇷
 
 Designing systems. Building solutions. Shipping software.
 
@@ -12,8 +12,8 @@ Designing systems. Building solutions. Shipping software.
 
 ### About me
 
-- 💼 Lead Developer & Project Manager at **Nexus GeoEngenharia**, building backend systems and web apps for water network management
-- 🎯 Product-minded: I think beyond the code, about the final product, the people using it and how it sells
+- 💼 Lead Developer & Project Manager at **Nexus GeoEngenharia**, building backend systems, web apps and AI/LLM features for water network management
+- 🎯 I like owning the whole thing, from the code to the product decisions to how it sells
 - 🎓 Multiplatform Software Development @ FATEC São José dos Campos
 - ⚽ Outside of code: football, games and small side projects
 
